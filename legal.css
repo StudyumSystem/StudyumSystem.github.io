@@ -1,0 +1,42 @@
+/* Legal pages (Privacy Policy, Terms of Use, Terms of Sale, Body Data Notice), 5 Dec 2026.
+   Awsoy, 31 Dec 2026: the home page's light grey header and footer (home.css), with the text on #F5F5F7, like Apple's legal pages. */
+
+.legal-page { background: #f5f5f7; }
+.legal-page .nav { background: rgba(245, 245, 247, 0.85); box-shadow: inset 0 -1px 0 #d2d2d7; }
+.legal-page .nav .btn { min-width: 0; }
+
+.legal {
+  max-width: 760px; margin: 0 auto;
+  padding: calc(max(calc(70 * var(--u)), 56px) + 72px) 24px 96px;
+  background: #f5f5f7; color: #1d1d1f;
+  font-size: 17px; line-height: 1.47; letter-spacing: -0.022em;
+}
+.legal .kicker { margin: 0; font-family: var(--display); font-weight: 600; font-size: 21px; line-height: 1.24; color: #6e6e73; }
+.legal h1 {
+  margin: 8px 0 0; white-space: normal;
+  font-family: var(--display); font-weight: 600; font-size: 48px; line-height: 1.08; letter-spacing: -0.003em;
+}
+.legal .updated { margin: 16px 0 0; font-size: 14px; line-height: 1.43; color: #6e6e73; }
+.legal .lead { margin: 32px 0 0; font-size: 21px; line-height: 1.38; letter-spacing: 0.011em; color: #1d1d1f; }
+.legal h2 {
+  margin: 48px 0 0; padding-top: 24px; border-top: 1px solid #d2d2d7;
+  font-family: var(--display); font-weight: 600; font-size: 24px; line-height: 1.17; letter-spacing: 0.009em;
+}
+.legal p, .legal ul { margin: 13px 0 0; color: #424245; }
+.legal ul { padding-left: 1.2em; }
+.legal li + li { margin-top: 6px; }
+.legal strong { color: #1d1d1f; font-weight: 600; }
+.legal a { color: #0066cc; text-decoration: underline; text-underline-offset: 2px; }
+.legal a:hover { color: #0077ed; }
+
+.legal-page .foot { padding-left: 24px; padding-right: 24px; }
+.legal-page .foot-inner { max-width: 712px; margin: 0 auto; }
+
+@media (max-width: 899px), (max-aspect-ratio: 1/1) {
+  .legal { padding: 56px 20px 64px; padding-top: calc(56px + 40px); font-size: 16px; line-height: 26px; }
+  .legal .kicker { font-size: 17px; }
+  .legal h1 { font-size: 34px; line-height: 1.12; }
+  .legal .lead { margin-top: 21px; font-size: 19px; line-height: 1.4; }
+  .legal h2 { margin-top: 34px; padding-top: 21px; font-size: 21px; }
+  .legal-page .foot { padding: 0 20px calc(22px + env(safe-area-inset-bottom)); }
+}
